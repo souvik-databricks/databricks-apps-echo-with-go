@@ -1,0 +1,19 @@
+# Compiled binary (built locally for testing; container builds to /tmp/app/main)
+/main
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+*.out
+*.cover
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Databricks bundle state
+.databricks/

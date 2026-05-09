@@ -1,0 +1,8 @@
+# Conda env for the Databricks Apps Go runtime.
+# channel: conda-forge   |   pinned: go 1.25.x
+# Static binaries (CGO_ENABLED=0) — no extra C toolchain needed.
+name: go-echo-app
+channels:
+  - conda-forge
+dependencies:
+  - go=1.25
